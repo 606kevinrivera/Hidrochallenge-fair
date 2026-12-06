@@ -1,0 +1,97 @@
+===== D1 (equipo A)
+            pc_time_iso                                            event
+2026-10-08T17:33:50.026                               INICIO DE REGISTRO
+2026-10-08T17:47:48.881                                LIFTOFF detectado
+2026-10-08T17:47:52.087 EMERGENCIA DE PARACAÍDAS enviada desde Dashboard
+2026-10-08T17:47:53.250                                  APOGEO ≈ 37.3 m
+2026-10-08T17:48:00.014 EMERGENCIA DE PARACAÍDAS enviada desde Dashboard
+2026-10-08T17:49:59.643                                  FIN DE REGISTRO
+ax_g: muestras con |a|>=16 g (saturación): 8
+ay_g: muestras con |a|>=16 g (saturación): 1
+az_g: muestras con |a|>=16 g (saturación): 1
+altitude_m describe:
+ count    18316.000000
+mean        93.463944
+std        245.596040
+min         -2.296023
+25%         -0.811967
+50%         -0.127693
+75%          0.901204
+max        738.523499
+Name: altitude_m, dtype: float64
+BMP filas con altitud > 60 m: 2321
+            pc_time_iso  tx_timestamp_ms  altitude_m  pressure_hpa  temperature_c
+2026-10-08T17:47:54.753          1396779  305.623566    758.690063          24.01
+2026-10-08T17:47:54.866          1396829  478.783539    758.690063          24.01
+2026-10-08T17:47:54.900          1396879  582.679565    758.690063          24.01
+2026-10-08T17:47:54.924          1396929  645.017151    758.690063          24.01
+2026-10-08T17:47:54.967          1396979  682.419739    758.690063          24.01
+2026-10-08T17:47:54.967          1397029  704.861267    758.690063          24.01
+2026-10-08T17:47:55.088          1397079  718.326172    758.690063          24.01
+2026-10-08T17:47:55.196          1397129  726.405151    758.690063          24.01
+2026-10-08T17:47:55.232          1397179  731.252502    758.690063          24.01
+2026-10-08T17:47:55.243          1397229  734.160950    758.690063          24.01
+2026-10-08T17:47:55.253          1397279  735.906006    758.690063          24.01
+2026-10-08T17:48:02.663          1401330  738.523499    758.690063          24.01
+2026-10-08T17:48:03.146          1401680  738.523499    758.690063          24.01
+2026-10-08T17:48:03.146          1401730  738.523499    758.690063          24.01
+2026-10-08T17:48:03.147          1401780  738.523499    758.690063          24.01
+2026-10-08T17:48:03.251          1401830  738.523499    758.690063          24.01
+2026-10-08T17:48:03.251          1401880  738.523499    758.690063          24.01
+2026-10-08T17:48:03.261          1401930  738.523499    758.690063          24.01
+2026-10-08T17:48:03.271          1401980  738.523499    758.690063          24.01
+2026-10-08T17:48:03.281          1402030  738.523499    758.690063          24.01
+p0 (mediana 200 primeras): 828.55859375
+max alt_from_p: 736.9486678788633  p min: 758.6900634765625
+vuelo: altitude_m max en ventana: 738.5234985351562 en 2026-10-08T17:48:02.663
+vuelo: alt_from_p max en ventana: 736.9486678788633
+MPU: retrocesos de tx_timestamp: 64; magnitudes: {'count': 64.0, 'mean': -55.1875, 'std': 6.900368060116747, 'min': -61.0, '25%': -60.0, '50%': -60.0, '75%': -50.0, 'max': -40.0}
+MPU: huecos > 5x periodo: 299; mayor hueco ms: 4011.0
+BMP: retrocesos de tx_timestamp: 24; magnitudes: {'count': 24.0, 'mean': -50.0, 'std': 0.0, 'min': -50.0, '25%': -50.0, '50%': -50.0, '75%': -50.0, 'max': -50.0}
+BMP: huecos > 5x periodo: 74; mayor hueco ms: 4051.0
+duplicados exactos (filas): 63 por tipo: {'MPU': 51, 'BMP': 9, 'GPS': 3}
+GPS: valores únicos lat/lon/fix/sat: [{'latitude_deg': 0.0, 'longitude_deg': 0.0, 'gps_fix': 0.0, 'satellites': 0.0}]
+parachute_command no nulos: 0
+Tipos especiales:
+             pc_time_iso       sensor_type  tx_timestamp_ms
+2026-10-08T17:48:00.131 GROUND_CMD_STATUS          1395845
+2026-10-08T17:48:00.431 GROUND_CMD_STATUS          1396127
+2026-10-08T17:48:02.194           CMD_ACK          1402369
+MPU muestras en ventana de 50 s: 4004 -> Hz 80.08
+duración registro total (s): 969.575
+
+===== D2 (equipo B)
+origen x estado:
+ estado   0   1    2    3    4
+origen                       
+E       82  21  115  137  875
+L        1   0    0    0   73
+seq de L presentes también en E: 74 de 74
+columnas que difieren entre E y L para mismo seq: {}
+E: seq saltos (paquetes perdidos estimados): 449 de 1679
+E: periodo tMs mediana: 512.0  p95: 554.0  max: 12832.0
+estado vs tVueloMs (min,max) por estado:
+           min     max  count
+estado                      
+0          -1      -1     83
+1          38     520     21
+2         544    3328    115
+3        3400   28307    137
+4       28816  596366    948
+estado: primeras filas de cada cambio:
+ seq   tMs  tVueloMs  estado  altFus  accTotal  velVert  servoActivado
+  30 18744        -1       0    -0.1     0.928    -0.28              0
+ 112 35935        38       1     0.1     6.253     2.88              0
+ 133 36441       544       2    12.8     1.262    29.07              0
+ 251 39297      3400       3    29.6     0.317    -4.45              1
+ 604 64713     28816       4    -1.4     0.980     0.00              1
+altFus max: 30.7  altBaro max: 32.9  maxAlt final: 30.7
+tApogeo / tQuemado finales: 3.33 0.52
+gpsFix=1 filas: 334 ; gpsSat valores: {0: 1002, 12: 209, 8: 41, 11: 38, 10: 14}
+servoActivado=1 primera fila:
+ seq   tMs  tVueloMs  estado  altFus
+ 236 38892      2995       2    30.5
+duración tMs (s): 613.519
+accTotal max: 14.499  gyro max abs: {'gyroX': 516.7, 'gyroY': 1154.4, 'gyroZ': 552.8}
+roll fuera de [-180,180]: 401
+norma cuaternión: min 0.999922066963221 max 1.0000748471989485

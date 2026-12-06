@@ -1,0 +1,16 @@
+codigo,principio,criterio,valor,justificacion
+F1,F,El conjunto está actualizado,1,Cada versión tiene fecha y DOI propio; el registro permite publicar nuevas versiones
+F2,F,Indexado en catálogos y buscadores,1,Los registros se envían a DataCite y OpenAIRE y exponen Schema.org para buscadores
+F3,F,Búsqueda con filtros sobre Linked Data,0.5,"Búsqueda con filtros por tipo, licencia y comunidad, pero no sobre Linked Data"
+A1,A,Almacenar o referenciar datos fácilmente,1,Formulario web de carga y DOI para referenciar
+A2,A,Interfaz de ingreso con Linked Data,0.5,"El formulario usa vocabularios controlados (licencias, ORCID, afiliaciones) pero no captura metadatos como Linked Data completo"
+A3,A,Acceso directo por HTTP(S),1,Descarga por HTTPS y API REST
+A4,A,Acceso público privado o restringido,1,"Permite acceso abierto, restringido, embargado o solo metadatos"
+I1,I,Metadatos en RDF,1,Exporta los metadatos en JSON-LD y DCAT
+I2,I,Ontologías establecidas,1,"Usa Schema.org, DCAT y el esquema DataCite"
+I3,I,Vocabularios de dominio,0.5,"Admite palabras clave y temas, pero no un vocabulario de telemetría o aeroespacial"
+I4,I,URI para cada concepto,0.5,"Registros, autores (ORCID) y licencias tienen URI; las variables de los datos no"
+R1,R,Licencia como Linked Data,1,La licencia se declara con identificador y URI en los metadatos
+R2,R,Procedencia estructurada,0.5,"Registra creadores, colaboradores, fechas y versiones, sin un modelo formal de procedencia"
+R3,R,Relaciones con otros conjuntos,1,"Permite enlaces tipados a otros registros, código y publicaciones"
+R4,R,Validación o controles,0.5,Verifica la integridad de los archivos con sumas de control y las comunidades revisan los envíos; no valida el contenido de los datos

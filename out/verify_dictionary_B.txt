@@ -1,0 +1,8 @@
+variables en diccionario: 51 | columnas CSV: 51
+faltan en diccionario: []
+sobran en diccionario: []
+unidades marcadas como probables: [('roll', 'rad (probable)'), ('gpsVel', 'm/s (probable)')]
+d(roll)/dt vs gyroX: correlación -0.041, pendiente -0.078
+d(roll)/dt vs gyroY: correlación 0.982, pendiente 0.976
+d(roll)/dt vs gyroZ: correlación -0.414, pendiente -0.954
+Si la pendiente con gyro (°/s) es ~1, roll está en grados (ángulo acumulado); si fuera ~0,0175, en radianes.

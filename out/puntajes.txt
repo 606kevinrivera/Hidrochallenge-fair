@@ -1,0 +1,26 @@
+== Instrumento A: WhatsApp como plataforma
+  F: 0 / 3 = 0.0 %
+  A: 1 / 4 = 25.0 %
+  I: 0 / 4 = 0.0 %
+  R: 0 / 4 = 0.0 %
+  Total: 1 / 15 puntos = 6.7 %
+  Criterios cumplidos parcialmente: ['A1', 'A4']; cumplidos totalmente: []
+
+== Referencia: repositorios de 11 universidades (López-Hoyos y Roa-Martínez, 2024)
+  F: 83.3 % a 83.3 %
+  A: 87.5 % a 100.0 %
+  I: 100.0 % a 100.0 %
+  R: 100.0 % a 100.0 %
+  Rango por principio: 83.3 % a 100.0 %
+  Si R = 2,5 (texto del artículo): R = 83.3 %; el rango no cambia
+
+== Instrumento B: FAIRsFAIR v0.8, calificación manual
+  Métricas: 17; puntos máximos en F-UJI: 26
+  D1: 1 / 17 = 5.9 %  (F 0/5, A 0/4, I 0/3, R 1/5)
+      cumple: ['FsF-R1.3-02D']
+  D2: 1 / 17 = 5.9 %  (F 0/5, A 0/4, I 0/3, R 1/5)
+      cumple: ['FsF-R1.3-02D']
+
+== Instrumento C: buenas prácticas de datos en la Web
+  D1: Parcial 4, No 3 (de 7)
+  D2: No 5, Sí 2 (de 7)

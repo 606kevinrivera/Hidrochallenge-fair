@@ -1,0 +1,16 @@
+codigo,principio,criterio,valor,justificacion
+F1,F,El conjunto está actualizado,0,Sin versión ni fecha de los datos
+F2,F,Indexado en catálogos o buscadores,0,El chat es privado
+F3,F,Búsqueda con filtros sobre Linked Data,0,Solo búsqueda de texto
+A1,A,Almacenar o referenciar datos fácilmente,0.5,Enviar es fácil pero no queda una referencia estable
+A2,A,Interfaz de ingreso con Linked Data,0,No hay formulario de metadatos
+A3,A,Acceso directo por HTTP(S),0,Solo desde la aplicación
+A4,A,Acceso público privado o restringido,0.5,Solo acceso privado
+I1,I,Metadatos en RDF,0,Sin metadatos
+I2,I,Ontologías establecidas,0,Sin esquema
+I3,I,Vocabularios de dominio,0,Sin vocabularios
+I4,I,URI para cada concepto,0,Ningún concepto tiene URI
+R1,R,Licencia como Linked Data,0,Sin licencia
+R2,R,Procedencia estructurada,0,Solo remitente y hora del mensaje
+R3,R,Relaciones con otros conjuntos,0,Sin enlaces
+R4,R,Validación o controles,0,Sin controles

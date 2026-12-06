@@ -1,0 +1,18 @@
+metrica,principio,nombre,puntaje_fuji_max,D1,D2,justificacion
+FsF-F1-01MD,F,Metadata and data are assigned a globally unique identifier,1,0,0,Los archivos solo existen en un chat; el nombre de archivo no es un identificador único global
+FsF-F1-02MD,F,Metadata and data are assigned a persistent identifier,1,0,0,Sin identificador persistente (DOI o Handle)
+FsF-F2-01M,F,"Metadata includes descriptive core elements (creator, title, data identifier, publisher, publication date, summary and keywords)",2,0,0,No hay metadatos descriptivos
+FsF-F3-01M,F,Metadata includes the identifier of the data it describes,1,0,0,No hay metadatos ni identificador
+FsF-F4-01M,F,Metadata is offered in such a way that it can be registered or indexed by search engines,2,0,0,Chat privado; nada indexable
+FsF-A1-01M,A,Metadata contains access level and access conditions of the data,1,0,0,No se declaran nivel ni condiciones de acceso
+FsF-A1-02MD,A,Metadata and data are retrievable by their identifier,2,0,0,No hay identificador con el cual recuperarlos
+FsF-A1.1-01MD,A,A standardized communication protocol is used to access metadata and data,2,0,0,Solo accesibles dentro de la aplicación de mensajería
+FsF-A1.2-01MD,A,Metadata and data are accessible through a standardized communication protocol which supports authentication,2,0,0,Sin protocolo estándar de acceso
+FsF-I1-01M,I,Metadata is represented using a formal knowledge representation language,2,0,0,Sin metadatos formales
+FsF-I2-01M,I,Metadata uses registered semantic resources,2,0,0,Sin vocabularios registrados
+FsF-I3-01M,I,Metadata includes qualified references between the data and its related entities,2,0,0,Sin enlaces a entidades relacionadas
+FsF-R1-01M,R,Metadata specifies the content of the data,2,0,0,No hay metadatos que describan el contenido; las unidades de D1 están en los nombres de columna del propio archivo
+FsF-R1.1-01M,R,Metadata includes license information under which data can be reused,1,0,0,Sin licencia
+FsF-R1.2-01M,R,Metadata includes provenance information about data creation or generation,1,0,0,Sin procedencia declarada
+FsF-R1.3-01M,R,Metadata follows a standard recommended by the target research community of the data,1,0,0,No hay metadatos
+FsF-R1.3-02D,R,Data is available in a file format recommended by the target research community,1,1,1,CSV es un formato abierto (D1 incluye además un binario sin especificación)

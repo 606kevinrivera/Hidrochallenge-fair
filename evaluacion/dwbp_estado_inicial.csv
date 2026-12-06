@@ -1,0 +1,8 @@
+bp,nombre,D1,D2,hallazgo
+BP3,Metadatos estructurales,Parcial,No,Sin diccionario; D1 declara unidades en 10 de sus 20 nombres de columna; D2 usa códigos sin documentar
+BP5,Procedencia,Parcial,No,D1 registra en events.csv los comandos manuales de paracaídas; D2 no distingue activación manual de automática
+BP6,Calidad de los datos,No,No,"Sin marcas de calidad: falla del barómetro, GPS en 0, 8 lecturas saturadas del acelerómetro y huecos de hasta 4 s (D1); 26,7 % de paquetes perdidos, huecos de hasta 12,8 s y filas repetidas (D2)"
+BP7,Indicador de versión,No,No,Ningún archivo declara versión
+BP9,Identificadores persistentes,No,No,Sin identificador ni autores; los datos no pueden citarse
+BP12,Formatos legibles por máquina,Parcial,Sí,CSV en ambos; el binario de D1 no tiene especificación
+BP13,Datos independientes de la configuración regional,Parcial,Sí,D1 usa fechas ISO 8601 sin zona horaria; D2 usa solo números y tiempos relativos

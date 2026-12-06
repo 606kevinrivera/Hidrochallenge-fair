@@ -1,0 +1,131 @@
+
+==================== Equipo A telemetry.csv: raw/A_telemetry.csv
+filas: 110891 columnas: 20
+columnas: ['pc_time_iso', 'sensor_type', 'tx_timestamp_ms', 'ax_g', 'ay_g', 'az_g', 'altitude_m', 'temperature_c', 'pressure_hpa', 'latitude_deg', 'longitude_deg', 'gps_fix', 'satellites', 'parachute_command', 'rx_espnow_frames', 'rx_sensor_packs', 'rx_bad_length', 'rx_queue_drops', 'rx_last_age_ms', 'rx_last_len']
+                     dtype  no_nulos  pct_nulos  n_unicos            min           max
+pc_time_iso            str    110891        0.0     27084            NaN           NaN
+sensor_type            str    110891        0.0         6            NaN           NaN
+tx_timestamp_ms      int64    110891        0.0    109768  545860.000000  1.521658e+06
+ax_g               float64     90685       18.2      3315     -12.336914  1.599951e+01
+ay_g               float64     90685       18.2      2394     -16.000000  1.050928e+01
+az_g               float64     90685       18.2      3449     -16.000000  1.560986e+01
+altitude_m         float64     18316       83.5     15916      -2.296023  7.385235e+02
+temperature_c      float64     18316       83.5       390      24.010000  3.056000e+01
+pressure_hpa       float64     18316       83.5      3147     758.690063  8.289423e+02
+latitude_deg       float64       919       99.2         1       0.000000  0.000000e+00
+longitude_deg      float64       919       99.2         1       0.000000  0.000000e+00
+gps_fix            float64       919       99.2         1       0.000000  0.000000e+00
+satellites         float64       919       99.2         1       0.000000  0.000000e+00
+parachute_command  float64         0      100.0         0            NaN           NaN
+rx_espnow_frames   float64       968       99.1       948    8186.000000  2.191800e+04
+rx_sensor_packs    float64       968       99.1       948   65481.000000  1.753300e+05
+rx_bad_length      float64       968       99.1         3       0.000000  3.000000e+00
+rx_queue_drops     float64       968       99.1         1       0.000000  0.000000e+00
+rx_last_age_ms     float64       968       99.1       192      10.000000  6.898000e+03
+rx_last_len        float64       968       99.1         1     208.000000  2.080000e+02
+
+sensor_type counts:
+ sensor_type
+MPU                  90685
+BMP                  18316
+RX_STATUS              968
+GPS                    919
+GROUND_CMD_STATUS        2
+CMD_ACK                  1
+Name: count, dtype: int64
+
+-- BMP: 18316 filas; columnas con datos: ['pc_time_iso', 'sensor_type', 'tx_timestamp_ms', 'altitude_m', 'temperature_c', 'pressure_hpa']
+   dt tx_timestamp_ms: mediana 50.0 p5 50.0 p95 50.0 neg 24 dup 41
+
+-- CMD_ACK: 1 filas; columnas con datos: ['pc_time_iso', 'sensor_type', 'tx_timestamp_ms']
+
+-- GPS: 919 filas; columnas con datos: ['pc_time_iso', 'sensor_type', 'tx_timestamp_ms', 'latitude_deg', 'longitude_deg', 'gps_fix', 'satellites']
+   dt tx_timestamp_ms: mediana 1000.0 p5 1000.0 p95 2000.0 neg 0 dup 7
+
+-- GROUND_CMD_STATUS: 2 filas; columnas con datos: ['pc_time_iso', 'sensor_type', 'tx_timestamp_ms']
+   dt tx_timestamp_ms: mediana 282.0 p5 282.0 p95 282.0 neg 0 dup 0
+
+-- MPU: 90685 filas; columnas con datos: ['pc_time_iso', 'sensor_type', 'tx_timestamp_ms', 'ax_g', 'ay_g', 'az_g']
+   dt tx_timestamp_ms: mediana 10.0 p5 10.0 p95 10.0 neg 64 dup 0
+
+-- RX_STATUS: 968 filas; columnas con datos: ['pc_time_iso', 'sensor_type', 'tx_timestamp_ms', 'rx_espnow_frames', 'rx_sensor_packs', 'rx_bad_length', 'rx_queue_drops', 'rx_last_age_ms', 'rx_last_len']
+   dt tx_timestamp_ms: mediana 1000.0 p5 1000.0 p95 1002.6999999999999 neg 0 dup 0
+
+pc_time rango: 2026-10-08 17:33:50.067000 -> 2026-10-08 17:49:59.642000 duración s: 969.575
+pc_time no monótono: 0
+tx_timestamp no monótono global: 1011
+filas duplicadas exactas: 63
+
+==================== Equipo B telemetria.csv: raw/B_telemetria_2026-10-08T19-35-05-048Z.csv
+filas: 1304 columnas: 51
+columnas: ['origen', 'seq', 'tMs', 'tVueloMs', 'estado', 'accX', 'accY', 'accZ', 'gyroX', 'gyroY', 'gyroZ', 'accTotal', 'accVert', 'tilt', 'azimut', 'roll', 'qw', 'qx', 'qy', 'qz', 'altFus', 'altBaro', 'altMSL', 'velVert', 'velHoriz', 'velTotal', 'mach', 'pres', 'tempBMP', 'tempAHT', 'tempBMI', 'humedad', 'puntoRocio', 'densidad', 'presDin', 'maxAlt', 'maxVel', 'maxAcc', 'maxGyro', 'maxTilt', 'tQuemado', 'tApogeo', 'rssi', 'gpsLat', 'gpsLon', 'gpsAlt', 'gpsVel', 'gpsSat', 'gpsFix', 'rssiLoRa', 'servoActivado']
+                 dtype  no_nulos  pct_nulos  n_unicos           min            max
+origen             str      1304        0.0         2           NaN            NaN
+seq              int64      1304        0.0      1230     30.000000    1708.000000
+tMs              int64      1304        0.0      1230  18744.000000  632263.000000
+tVueloMs         int64      1304        0.0      1149     -1.000000  596366.000000
+estado           int64      1304        0.0         5      0.000000       4.000000
+accX           float64      1304        0.0       500     -8.115000       3.835000
+accY           float64      1304        0.0       529     -5.891000      14.325000
+accZ           float64      1304        0.0       610     -4.317000       1.924000
+gyroX          float64      1304        0.0       469   -449.100000     516.700000
+gyroY          float64      1304        0.0       579   -819.600000    1154.400000
+gyroZ          float64      1304        0.0       494   -552.800000     417.500000
+accTotal       float64      1304        0.0       415      0.064000      14.499000
+accVert        float64      1304        0.0       419    -24.310000     131.530000
+tilt           float64      1304        0.0       501      0.500000     117.700000
+azimut         float64      1304        0.0       758      0.100000     359.700000
+roll           float64      1304        0.0      1082   -411.970000     327.710000
+qw             float64      1304        0.0       933     -0.865400       0.821900
+qx             float64      1304        0.0       955     -0.976900       0.956300
+qy             float64      1304        0.0       989     -0.972100       0.946200
+qz             float64      1304        0.0       884     -0.794000       0.623100
+altFus         float64      1304        0.0       202     -7.400000      30.700000
+altBaro        float64      1304        0.0       147     -7.000000      32.900000
+altMSL         float64      1304        0.0       211   1712.700000    1750.800000
+velVert        float64      1304        0.0       353     -6.150000      29.970000
+velHoriz       float64      1304        0.0       309      0.000000      36.060000
+velTotal       float64      1304        0.0       349      0.000000      36.060000
+mach           float64      1304        0.0        75      0.000000       0.102000
+pres           float64      1304        0.0        39    819.800000     823.700000
+tempBMP        float64      1304        0.0       408     28.860000      36.790000
+tempAHT        float64      1304        0.0       188     28.350000      36.300000
+tempBMI        float64      1304        0.0       243     30.030000      36.330000
+humedad        float64      1304        0.0        96     37.200000      54.100000
+puntoRocio     float64      1304        0.0       167     16.790000      20.640000
+densidad       float64      1304        0.0       189      0.922500       0.949400
+presDin        float64      1304        0.0       246      0.000000     604.800000
+maxAlt         float64      1304        0.0        72      0.000000      30.700000
+maxVel         float64      1304        0.0        22      0.000000      36.070000
+maxAcc         float64      1304        0.0         5      0.000000      15.860000
+maxGyro        float64      1304        0.0        13      0.000000    1575.200000
+maxTilt        float64      1304        0.0        78      0.000000     119.700000
+tQuemado       float64      1304        0.0         2     -1.000000       0.520000
+tApogeo        float64      1304        0.0         2     -1.000000       3.330000
+rssi           float64      1230        5.7        59    -97.000000     -37.000000
+gpsLat         float64      1304        0.0        12      2.447506       2.447553
+gpsLon         float64      1304        0.0         8    -76.599533     -76.599327
+gpsAlt         float64      1304        0.0        14   1758.000000    1766.900000
+gpsVel         float64      1304        0.0        12      0.000000       5.120000
+gpsSat           int64      1304        0.0         5      0.000000      12.000000
+gpsFix           int64      1304        0.0         2      0.000000       1.000000
+rssiLoRa       float64        74       94.3        22   -108.000000     -82.000000
+servoActivado    int64      1304        0.0         2      0.000000       1.000000
+
+origen counts:
+ origen
+E    1230
+L      74
+Name: count, dtype: int64
+estado counts:
+ estado
+0     83
+1     21
+2    115
+3    137
+4    948
+Name: count, dtype: int64
+dt tMs: mediana 512.0 p5 -1531.0 p95 2048.0 neg 74
+seq saltos !=1: 215 valores de salto: {4.0: 81, -3.0: 72, 2.0: 22, 3.0: 15, 5.0: 4, 8.0: 2, 10.0: 2, 6.0: 2, 18.0: 2, 9.0: 2}
+filas duplicadas exactas: 0
+seq duplicados: 74

@@ -1,0 +1,2 @@
+3.13.18 3.0.5 2.5.3
+F-UJI metrics spec: v0.8 (https://doi.org/10.5281/zenodo.15045911); F-UJI 4.0.1, commit 88085ba498f98583ef4523bda651e9d1a7c2f64f

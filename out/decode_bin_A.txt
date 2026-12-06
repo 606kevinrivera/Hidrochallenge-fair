@@ -1,0 +1,46 @@
+bytes 3104948 tramas de 28 B 110891 resto 0
+tramas sin sincronía: 0
+tipos: {0: 90685, 2: 18316, 4: 968, 1: 919, 6: 2, 5: 1}
+
+-- tipo 0: 90685 tramas; primeras 2:
+ type     ts        f0       f1        f2  f3  f4         u0         u1         u2  u3  u4  last
+    0 552041 -0.955078 0.070312 -0.030273 0.0 0.0 3212083200 1032847360 3170369536   0   0     0
+    0 552051 -0.966309 0.082031 -0.040527 0.0 0.0 3212271616 1034420224 3173384192   0   0     0
+
+-- tipo 1: 919 tramas; primeras 2:
+ type     ts  f0  f1  f2  f3  f4  u0  u1  u2  u3  u4  last
+    1 552448 0.0 0.0 0.0 0.0 0.0   0   0   0   0   0     0
+    1 553448 0.0 0.0 0.0 0.0 0.0   0   0   0   0   0     0
+
+-- tipo 2: 18316 tramas; primeras 2:
+ type     ts       f0    f1         f2  f3  f4         u0         u1         u2  u3  u4  last
+    2 552080 1.576367 26.68 828.558533 0.0 0.0 1070188135 1104507044 1146037183   0   0     0
+    2 552130 1.578909 26.68 828.558533 0.0 0.0 1070209459 1104507044 1146037183   0   0     0
+
+-- tipo 4: 968 tramas; primeras 2:
+ type     ts           f0           f1  f2  f3           f4   u0    u1  u2  u3  u4  last
+    4 545860 1.147103e-41 9.175842e-41 0.0 0.0 4.063766e-44 8186 65481   0   0  29   208
+    4 546860 1.149205e-41 9.192658e-41 0.0 0.0 3.643376e-44 8201 65601   0   0  26   208
+
+-- tipo 5: 1 tramas; primeras 2:
+ type      ts           f0           f1           f2           f3  f4  u0       u1         u2  u3  u4  last
+    5 1402369 1.401298e-45 6.065735e-36 1.523323e+23 2.942727e-44 0.0   1 83951873 1711343568  21   0     0
+
+-- tipo 6: 2 tramas; primeras 2:
+ type      ts           f0           f1  f2           f3  f4  u0       u1         u2      u3  u4  last
+    6 1395845 1.401298e-45 6.018532e-36 0.0 1.955995e-39 0.0   1 83886081          0 1395845   0     0
+    6 1396127 1.401298e-45 6.253632e-36 NaN 1.956391e-39 0.0   1 84213763 4294966293 1396127   0     0
+
+filas CSV: 110891  tramas BIN: 110891
+coincidencia de tx_timestamp fila a fila: 1.0
+MPU ax,ay,az idénticos CSV vs BIN: True
+BMP alt,temp,pres idénticos CSV vs BIN (tol 1e-4): True
+tipo BIN vs sensor_type CSV:
+ col_0    BMP  CMD_ACK  GPS  GROUND_CMD_STATUS    MPU  RX_STATUS
+row_0                                                          
+0          0        0    0                  0  90685          0
+1          0        0  919                  0      0          0
+2      18316        0    0                  0      0          0
+4          0        0    0                  0      0        968
+5          0        1    0                  0      0          0
+6          0        0    0                  2      0          0

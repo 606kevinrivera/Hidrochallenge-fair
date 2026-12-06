@@ -1,0 +1,18 @@
+metrica,principio,valor,justificacion
+FsF-F1-01MD,F,1,DOI 10.5281/zenodo.3571330
+FsF-F1-02MD,F,1,El DOI es persistente
+FsF-F2-01M,F,1,"Creadores, título, identificador, editor, fecha, descripción y palabras clave"
+FsF-F3-01M,F,1,Los metadatos incluyen el enlace al archivo de datos
+FsF-F4-01M,F,1,Registro indexado y con metadatos legibles por máquina
+FsF-A1-01M,A,1,Acceso abierto declarado
+FsF-A1-02MD,A,1,Se recupera por su DOI
+FsF-A1.1-01MD,A,1,HTTPS
+FsF-A1.2-01MD,A,1,HTTPS admite autenticación
+FsF-I1-01M,I,1,Metadatos en JSON-LD
+FsF-I2-01M,I,1,Usa Schema.org y DataCite
+FsF-I3-01M,I,1,Enlace tipado al repositorio de GitHub (Is supplement to)
+FsF-R1-01M,R,0,Solo declara un archivo comprimido; no describe las variables ni su contenido
+FsF-R1.1-01M,R,1,CC BY 4.0
+FsF-R1.2-01M,R,1,"Creadores, colaboradores (recolectores de datos), fechas y versión"
+FsF-R1.3-01M,R,1,Metadatos DataCite
+FsF-R1.3-02D,R,1,CSV y TSV dentro de un .zip
