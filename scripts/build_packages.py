@@ -160,9 +160,9 @@ def paquete_d1():
     dicc = pd.DataFrame(d, columns=["variable", "descripcion", "unidad", "tipo", "sensor", "fuente_de_la_unidad"])
     dicc.to_csv(c / "diccionario_D1.csv", index=False, encoding="utf-8")
 
-    autores = ["Andrés Felipe Mateus Montenegro", "Miguel Angel Medina Alarcón", "Laura Sofia Quintero Fernández",
+    autores = ["Andrés Felipe Mateus Montenegro", "Miguel Ángel Medina Alarcón", "Laura Sofia Quintero Fernández",
                "Luis Fernando Ordoñez Gómez", "Mariana Arturo Pabon"]
-    apa = ("Mateus Montenegro, A. F., Medina Alarcón, M. A., Quintero Fernández, L. S., "
+    apa = ("Mateus Montenegro, A. F., Medina Alarcón, M. Á., Quintero Fernández, L. S., "
            "Ordoñez Gómez, L. F., & Arturo Pabon, M.")
     titulo = "Telemetría de vuelo del equipo Rocket LMT en Hidrochallenge Colombia 2026"
     desc = ("Telemetría de un cohete de agua registrada durante la Competencia Hidrochallenge Colombia 2026 "
@@ -204,7 +204,7 @@ artículo de la Maestría en Computación sobre la publicación FAIR de datos de
 - **GPS sin posición:** latitud y longitud valen 0 en todas las filas de GPS ({resumen.get('GPS_SIN_FIX', 0)} filas `GPS_SIN_FIX`).
 - **Acelerómetro saturado** en {resumen.get('ACC_SATURADA', 0)} lecturas (`ACC_SATURADA`, rango ±16 g).
 - **Filas duplicadas:** {resumen.get('DUPLICADO', 0)} (`DUPLICADO`). **Tiempos fuera de orden:** {resumen.get('TIEMPO_DESORDENADO', 0)} (`TIEMPO_DESORDENADO`).
-- Las unidades vienen de los nombres de columna y de una respuesta tentativa del equipo; están pendientes de confirmar con el código del firmware. Si cambian, se publicará una nueva versión.
+- Las unidades vienen de los nombres de columna y de una respuesta tentativa del equipo; no se pudieron confirmar con el código del firmware antes de publicar. Si el equipo las confirma o corrige, se publicará una nueva versión.
 
 ## Cita recomendada
 {cita(apa, titulo)}
@@ -263,7 +263,7 @@ def paquete_d2():
         "°", "El equipo la marcó como rad (probable); su derivada coincide con gyroY en °/s (correlación 0,98), por lo que se corrigió a grados",
         "Corregida en la curaduría"]
     x.loc[x.variable == "gyroY", "fuente_de_la_unidad"] = "Confirmada por el equipo"
-    x.loc[x.variable == "gpsVel", ["unidad", "nota"]] = ["m/s (por confirmar)", "El equipo cree que es m/s; pendiente de confirmar con el firmware"]
+    x.loc[x.variable == "gpsVel", ["unidad", "nota"]] = ["m/s (probable, sin confirmar)", "El equipo cree que es m/s; no se pudo confirmar con el firmware antes de publicar"]
     x.loc[x.variable == "estado", "nota"] = ("0 = espera en la rampa, 1 = propulsión, 2 = ascenso sin propulsión, "
                                              "3 = descenso, 4 = en tierra (interpretación inferida de los datos y confirmada por el equipo)")
     extra = pd.DataFrame([
@@ -316,7 +316,7 @@ artículo de la Maestría en Computación sobre la publicación FAIR de datos de
 - **Pérdida de paquetes:** faltan 449 de 1.679 paquetes del enlace principal (26,7 %), con huecos de hasta 12,8 s ({n_hueco} paquetes contados en `paquetes_perdidos_antes`; {resumen.get('HUECO_PREVIO', 0)} filas `HUECO_PREVIO`).
 - **Filas repetidas:** las {resumen.get('COPIA_LORA', 0)} filas de origen L repiten paquetes ya recibidos por el enlace principal (`COPIA_LORA`).
 - **Paracaídas:** según el equipo, el apogeo no se detectó a tiempo y el paracaídas se abrió de forma manual; `servoActivado` no distingue la activación manual de la automática.
-- **Unidades:** se dedujeron del nombre y los rangos de los datos. `roll` se corrigió a grados; `gpsVel` está por confirmar.
+- **Unidades:** se dedujeron del nombre y los rangos de los datos. `roll` se corrigió a grados; la unidad de `gpsVel` no se pudo confirmar con el equipo (probablemente m/s).
 
 ## Cita recomendada
 {cita(apa, titulo)}

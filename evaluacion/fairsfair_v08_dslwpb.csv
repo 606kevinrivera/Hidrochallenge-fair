@@ -9,9 +9,9 @@ FsF-A1-02MD,A,1,Se recupera por su DOI
 FsF-A1.1-01MD,A,1,HTTPS
 FsF-A1.2-01MD,A,1,HTTPS admite autenticación
 FsF-I1-01M,I,1,Metadatos en JSON-LD
-FsF-I2-01M,I,1,Usa Schema.org y DataCite
+FsF-I2-01M,I,0,"No cumple: solo esquemas por defecto (Schema.org, Dublin Core, DataCite). Corregido de 1 a 0 tras contrastar con F-UJI (6 dic. 2026)"
 FsF-I3-01M,I,1,Enlace tipado al repositorio de GitHub (Is supplement to)
-FsF-R1-01M,R,0,Solo declara un archivo comprimido; no describe las variables ni su contenido
+FsF-R1-01M,R,1,Cumple: tipo de recurso y tamaño y tipo del archivo en los metadatos (la métrica no exige diccionario). No describe las variables. Corregido de 0 a 1 tras contrastar con F-UJI (6 dic. 2026)
 FsF-R1.1-01M,R,1,CC BY 4.0
 FsF-R1.2-01M,R,1,"Creadores, colaboradores (recolectores de datos), fechas y versión"
 FsF-R1.3-01M,R,1,Metadatos DataCite

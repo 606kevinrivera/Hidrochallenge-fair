@@ -24,3 +24,26 @@
 == Instrumento C: buenas prácticas de datos en la Web
   D1: Parcial 4, No 3 (de 7)
   D2: No 5, Sí 2 (de 7)
+
+== Instrumento A: Zenodo como plataforma (después)
+  F: 2.5 / 3 = 83.3 %
+  A: 3.5 / 4 = 87.5 %
+  I: 3 / 4 = 75.0 %
+  R: 3 / 4 = 75.0 %
+  Total: 12 / 15 puntos = 80.0 %
+
+== Instrumento B: FAIRsFAIR v0.8, calificación manual después de publicar
+  D1: 15 / 17  (F 5/5, A 3/4, I 2/3, R 5/5)
+      no cumple: ['FsF-A1-01M', 'FsF-I2-01M']
+  D2: 15 / 17  (F 5/5, A 3/4, I 2/3, R 5/5)
+      no cumple: ['FsF-A1-01M', 'FsF-I2-01M']
+  DSLWP-B: 16 / 17  (F 5/5, A 4/4, I 2/3, R 5/5)
+      no cumple: ['FsF-I2-01M']
+
+== F-UJI 4.0.1 (métricas v0.8)
+  D1: 22 / 26 puntos = 84.62 %  (F 100 %, A 85.71 %, I 66.67 %, R 83.33 %)
+      fecha 2026-12-07T01:46:41Z; métricas aprobadas 14 / 17; no aprobadas: ['FsF-F1-02MD', 'FsF-A1-01M', 'FsF-I2-01M']
+  D2: 22 / 26 puntos = 84.62 %  (F 100 %, A 85.71 %, I 66.67 %, R 83.33 %)
+      fecha 2026-12-07T01:47:53Z; métricas aprobadas 14 / 17; no aprobadas: ['FsF-F1-02MD', 'FsF-A1-01M', 'FsF-I2-01M']
+  DSLWP-B: 24 / 26 puntos = 92.31 %  (F 100 %, A 100 %, I 66.67 %, R 100 %)
+      fecha 2026-12-07T01:48:15Z; métricas aprobadas 15 / 17; no aprobadas: ['FsF-F1-02MD', 'FsF-I2-01M']

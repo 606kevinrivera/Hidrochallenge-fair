@@ -1,0 +1,18 @@
+metrica,principio,nombre,puntaje_fuji_max,D1,D2,justificacion
+FsF-F1-01MD,F,Metadata and data are assigned a globally unique identifier,1,1,1,DOI de Zenodo (D1: 10.5281/zenodo.24910795; D2: 10.5281/zenodo.24909998)
+FsF-F1-02MD,F,Metadata and data are assigned a persistent identifier,1,1,1,El DOI es persistente
+FsF-F2-01M,F,"Metadata includes descriptive core elements (creator, title, data identifier, publisher, publication date, summary and keywords)",2,1,1,"Creadores, título, identificador, editor, fecha, descripción y palabras clave"
+FsF-F3-01M,F,Metadata includes the identifier of the data it describes,1,1,1,Los metadatos incluyen los enlaces a cada archivo
+FsF-F4-01M,F,Metadata is offered in such a way that it can be registered or indexed by search engines,2,1,1,Registro indexado y con metadatos legibles por máquina
+FsF-A1-01M,A,Metadata contains access level and access conditions of the data,1,0,0,"No cumple: Zenodo solo exporta la licencia en los metadatos (DataCite y Schema.org), sin el nivel de acceso. Los archivos sí son públicos. Corregido de 1 a 0 tras contrastar con F-UJI (6 dic. 2026)"
+FsF-A1-02MD,A,Metadata and data are retrievable by their identifier,2,1,1,Se recupera por su DOI
+FsF-A1.1-01MD,A,A standardized communication protocol is used to access metadata and data,2,1,1,HTTPS
+FsF-A1.2-01MD,A,Metadata and data are accessible through a standardized communication protocol which supports authentication,2,1,1,HTTPS admite autenticación
+FsF-I1-01M,I,Metadata is represented using a formal knowledge representation language,2,1,1,Metadatos en JSON-LD
+FsF-I2-01M,I,Metadata uses registered semantic resources,2,0,0,"No cumple: Schema.org, Dublin Core y DataCite son esquemas por defecto y la métrica no los cuenta; no se usan vocabularios registrados. Corregido de 1 a 0 tras contrastar con F-UJI (6 dic. 2026)"
+FsF-I3-01M,I,Metadata includes qualified references between the data and its related entities,2,1,1,Enlace tipado al repositorio de código (Is supplemented by)
+FsF-R1-01M,R,Metadata specifies the content of the data,2,1,1,"Cumple: tipo de recurso y tipo de cada archivo en los metadatos. F-UJI no encuentra el tamaño por archivo ni las variables en los metadatos (1 de 2 puntos); el diccionario y datapackage.json son archivos, no metadatos"
+FsF-R1.1-01M,R,Metadata includes license information under which data can be reused,1,1,1,CC BY 4.0
+FsF-R1.2-01M,R,Metadata includes provenance information about data creation or generation,1,1,1,"Creadores, curador, fecha de recolección y procedencia en el README"
+FsF-R1.3-01M,R,Metadata follows a standard recommended by the target research community of the data,1,1,1,Metadatos DataCite
+FsF-R1.3-02D,R,Data is available in a file format recommended by the target research community,1,1,1,CSV

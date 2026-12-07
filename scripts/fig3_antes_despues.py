@@ -18,10 +18,10 @@ plt.rcParams.update({"font.family": "Liberation Serif", "font.size": 11, "axes.s
                      "axes.spines.right": False, "savefig.dpi": 300})
 fig, ax = plt.subplots(figsize=(7.0, 3.5))
 x = np.arange(4)
-colores = ["#d9d9d9", "#222222", "#8a8a8a"]
+colores = ["#f47230", "#257de0", "#9e9e9e"]  # antes (naranja), después (azul), referencia (gris)
 w = 0.26
 for i, (nombre, vals) in enumerate(series.items()):
-    b = ax.bar(x + (i - 1) * w, vals, w, label=nombre, color=colores[i % 3], edgecolor="black", linewidth=0.6)
+    b = ax.bar(x + (i - 1) * w, vals, w, label=nombre, color=colores[i % 3], edgecolor="white", linewidth=1.0)
     for r, v in zip(b, vals):
         ax.text(r.get_x() + r.get_width() / 2, v + 0.08, str(v), ha="center", va="bottom", fontsize=9)
 for j, m in enumerate(maximos):

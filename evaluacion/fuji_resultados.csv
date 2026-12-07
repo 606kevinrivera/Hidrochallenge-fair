@@ -1,0 +1,18 @@
+metrica,nombre,D1_estado,D1_puntos,D1_max,D2_estado,D2_puntos,D2_max,DSLWP-B_estado,DSLWP-B_puntos,DSLWP-B_max
+FsF-F1-01MD,Metadata and data are assigned a globally unique identifier.,pass,1,1,pass,1,1,pass,1,1
+FsF-F1-02MD,Metadata and data are assigned a persistent identifier.,fail,1,1,fail,1,1,fail,1,1
+FsF-F2-01M,"Metadata includes descriptive core elements (creator, title, data identifier, publisher, publication date, summary and keywords) to support data findability.",pass,2,2,pass,2,2,pass,2,2
+FsF-F3-01M,Metadata includes the identifier of the data it describes.,pass,1,1,pass,1,1,pass,1,1
+FsF-F4-01M,Metadata is offered in such a way that it can be registered or indexed by search engines.,pass,2,2,pass,2,2,pass,2,2
+FsF-A1-01M,Metadata contains access level and access conditions of the data.,fail,0,1,fail,0,1,pass,1,1
+FsF-A1-02MD,Metadata and data are retrievable by their identifier,pass,2,2,pass,2,2,pass,2,2
+FsF-A1.1-01MD,A standardized communication protocol is used to access metadata and data.,pass,2,2,pass,2,2,pass,2,2
+FsF-A1.2-01MD,Metadata and data are accessible through a standardized communication protocol which supports authentication.,pass,2,2,pass,2,2,pass,2,2
+FsF-I1-01M,Metadata is represented using a formal knowledge representation language.,pass,2,2,pass,2,2,pass,2,2
+FsF-I2-01M,Metadata uses registered semantic resources,fail,0,2,fail,0,2,fail,0,2
+FsF-I3-01M,Metadata includes qualified references between the data and its related entities.,pass,2,2,pass,2,2,pass,2,2
+FsF-R1-01M,Metadata specifies the content of the data.,pass,1,2,pass,1,2,pass,2,2
+FsF-R1.1-01M,Metadata includes license information under which data can be reused.,pass,1,1,pass,1,1,pass,1,1
+FsF-R1.2-01M,Metadata includes provenance information about data creation or generation.,pass,1,1,pass,1,1,pass,1,1
+FsF-R1.3-01M,Metadata follows a standard recommended by the target research community of the data.,pass,1,1,pass,1,1,pass,1,1
+FsF-R1.3-02D,Data is available in a file format recommended by the target research community.,pass,1,1,pass,1,1,pass,1,1
